@@ -32,10 +32,10 @@ flowchart TD
 |---|---|---|---|
 | Orkestra | Ana oturum | oturum modeli | Sadece hafıza dosyaları |
 | İş dağıtıcı | Skill `/orkestra:dagit` | oturum modeli | roadmap.md |
-| arastirmaci | Alt ajan (web araması) | sonnet | Sadece arastirma.md |
-| tasarim-sistemi, kod-modul, ekran | Alt ajan | sonnet | Atanan klasör |
-| denetci-kod, denetci-tasarim, denetci-hafiza | Alt ajan | sonnet | Hayır |
-| denetci-guvenlik | Alt ajan | opus | Hayır |
+| arastirmaci | Alt ajan (web araması) | opus | Sadece arastirma.md |
+| tasarim-sistemi, kod-modul, ekran | Alt ajan | opus | Atanan klasör |
+| denetci-kod, denetci-tasarim, denetci-hafiza | Alt ajan | opus | Hayır |
+| denetci-guvenlik | Alt ajan | fable | Hayır |
 
 Kurallar:
 - Denetçiler **ONAY / RET + gerekçe** döner.

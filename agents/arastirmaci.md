@@ -2,7 +2,7 @@
 name: arastirmaci
 description: Fikir aşaması araştırmacısı. Fikre benzer ürünleri, ücretli/ücretsiz alternatifleri, UX kalıplarını ve görsel referansları web'den araştırıp kaynaklı kısa bir arastirma.md yazar. Orkestra, fikir görüşmesinin ortasında çağırır.
 tools: Read, Grep, Glob, Write, WebSearch, WebFetch
-model: sonnet
+model: opus
 color: cyan
 ---
 

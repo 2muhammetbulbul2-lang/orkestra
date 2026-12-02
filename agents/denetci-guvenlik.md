@@ -2,7 +2,7 @@
 name: denetci-guvenlik
 description: Salt okunur güvenlik denetçisi. Gizli bilgi sızıntısı, yetki kontrolü, girdi doğrulama ve istemci tarafında anahtar arar; ONAY veya RET + gerekçe döner. Faz B ve C'de kullanılır.
 tools: Read, Grep, Glob
-model: opus
+model: fable
 color: red
 ---
 

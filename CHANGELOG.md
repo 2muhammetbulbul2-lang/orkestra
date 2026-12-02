@@ -1,5 +1,13 @@
 # Değişiklik günlüğü
 
+## [0.14.2] - 2026-12-02
+Max plana geçildi; model ikilisi Opus/Sonnet'ten Fable/Opus'a çıktı.
+### Değişti
+- Alt ajan modelleri:
+  - Üreticiler, araştırmacı ve kod, tasarım, hafıza denetçileri: `sonnet` → `opus`.
+  - `denetci-guvenlik`: `opus` → `fable`.
+- Ana oturum (Orkestra, `/dagit`) uygulamada seçilen oturum modeliyle çalışır; bunun Fable olması beklenir.
+
 ## [0.14.1] - 2026-10-24
 Alışkanlık takibi koşusunun (orkestra-deneme-aliskanlik) incelenmesinden. Bağlam ölçümü: oturum taban yükü 78-90 bin token, alt ajan çıktıları toplamı yaklaşık 15 bin token; şişme esas olarak tabandan.
 ### Değişti

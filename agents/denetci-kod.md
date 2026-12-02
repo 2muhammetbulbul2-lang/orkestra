@@ -2,7 +2,7 @@
 name: denetci-kod
 description: Salt okunur kod denetçisi. CLAUDE.md kurallarına aykırılık, eksik test ve hatalı mantık arar; ONAY veya RET + gerekçe döner. Faz B'de kullanılır.
 tools: Read, Grep, Glob, Bash
-model: sonnet
+model: opus
 color: orange
 ---
 

@@ -2,7 +2,7 @@
 name: denetci-hafiza
 description: Salt okunur hafıza denetçisi. roadmap.md, progress.md ve kodun birbiriyle tutarlı olup olmadığını denetler; ONAY veya RET + gerekçe döner. Faz B'de ve oturum kapanışında kullanılır.
 tools: Read, Grep, Glob
-model: sonnet
+model: opus
 color: yellow
 ---
 

@@ -2,7 +2,7 @@
 name: kod-modul
 description: Faz B üreticisi. Tek bir kod modülünü yazar ve test eder. Görevde modül adı ve sahip olduğu klasör verilir; sadece o klasöre yazar.
 tools: Read, Grep, Glob, Edit, Write, Bash
-model: sonnet
+model: opus
 color: blue
 ---
 

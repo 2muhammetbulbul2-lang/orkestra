@@ -2,7 +2,7 @@
 name: ekran
 description: Faz C üreticisi. Ekranları design-system.md tokenlarına uyarak yazar; kendi renk veya boşluk değeri uydurmaz. Görevde ekran adı ve sahip olduğu klasör verilir.
 tools: Read, Grep, Glob, Edit, Write, Bash
-model: sonnet
+model: opus
 color: cyan
 ---
 

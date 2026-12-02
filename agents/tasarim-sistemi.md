@@ -2,7 +2,7 @@
 name: tasarim-sistemi
 description: Faz A üreticisi. fikir.md ve roadmap.md'ye göre projeye özel design-system.md (renk tokenları, tipografi, boşluk, bileşenler, kırılımlar, erişilebilirlik) ve kullanıcı onayı için design-preview.html, yön seçimi için 3 alternatifli design-yonler.html yazar. Orkestra Faz A'da çağırır.
 tools: Read, Grep, Glob, Edit, Write
-model: sonnet
+model: opus
 color: green
 ---
 

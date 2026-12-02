@@ -2,7 +2,7 @@
 name: denetci-tasarim
 description: Salt okunur tasarım denetçisi. design-system.md'nin kendisini (Faz A) veya ekranların ona uyumunu, responsive davranışı ve erişilebilirliği (Faz C) denetler; ONAY veya RET + gerekçe döner.
 tools: Read, Grep, Glob
-model: sonnet
+model: opus
 color: purple
 ---
 
